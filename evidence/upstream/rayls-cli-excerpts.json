@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "compose-generator",
+    "commit": "c356f9211b168c643d8f25d26df709af7dc4dd92",
+    "url": "https://github.com/raylsnetwork/rayls-sovereign-cli/blob/c356f9211b168c643d8f25d26df709af7dc4dd92/internal/docker/docker_config.go",
+    "gitBlobSha1": "c7486803dfea03475d211b470473fe9ea8846632",
+    "lines": {
+      "213": "const axylNodeImage = raylsECRPrefix + \"rayls-privacy-axyl:latest\"",
+      "279": "func getAxylPrivacyNodeServices(participants []string, local bool) map[string]*Service {",
+      "281": "image, pullPolicy := localImage(axylNodeImage, local)",
+      "285": "networkId := 12345 + i",
+      "287": "initName := serviceName + \"-init\"",
+      "309": "services[serviceName] = &Service{",
+      "312": "Restart:    \"unless-stopped\",",
+      "994": "func GetPrivacyNodeOnlyConfig(local bool) *DockerCompose {",
+      "997": "\"privacy-node-a-data\": map[string]interface{}{},",
+      "999": "Services: map[string]*Service{},",
+      "1001": "for name, svc := range getAxylPrivacyNodeServices([]string{\"a\"}, local) {",
+      "1004": "return compose"
+    }
+  },
+  {
+    "kind": "stack-manager",
+    "commit": "c356f9211b168c643d8f25d26df709af7dc4dd92",
+    "url": "https://github.com/raylsnetwork/rayls-sovereign-cli/blob/c356f9211b168c643d8f25d26df709af7dc4dd92/internal/stacks/stack_manager.go",
+    "gitBlobSha1": "25613c621ace5d099a2ec898603a79763d0db0cd",
+    "lines": {
+      "303": "func InitPrivacyNodeOnly(local bool) error {",
+      "305": "generated, err := generatePrivacyNodeOnlyCompose(local)",
+      "367": "source := envfile.Lookup(fileVars, \"RAYLS_AXYL_IMAGE\")",
+      "369": "source = \"public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest\"",
+      "373": "return fmt.Errorf(\"pulling axyl node image: %w\", err)"
+    }
+  }
+]

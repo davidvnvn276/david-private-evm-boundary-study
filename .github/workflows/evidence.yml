@@ -1,0 +1,40 @@
+name: Verify private EVM evidence
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  offline:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python verify.py
+      - run: python lab/check_controls.py
+  evm-replay:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm install --no-package-lock --ignore-scripts --no-audit --no-fund
+      - run: npm run replay -- replay-cancun cancun
+      - run: npm run replay -- replay-prague prague
+      - run: python verify.py --compare replay-cancun replay-prague

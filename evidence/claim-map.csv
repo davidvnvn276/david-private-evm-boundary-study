@@ -1,0 +1,9 @@
+claim,result,verify_at,scope
+Isolation,"ApprovalBook runtime identical, 42/0 then 42/17",evidence/local/rpc.json; evidence/prague/rpc.json,Fresh Hardhat/EDR ledgers; same deployment account & nonce
+Writer control,Viewer write mined failed; same viewer reads total,evidence/local/rpc.json; evidence/prague/rpc.json,Own fixture only; no node/RPC allowlist test
+Runtime boundary,"24,576 accepted; 24,577 mined failed on baseline",evidence/local/rpc.json; evidence/prague/rpc.json,EIP-170 profile; trace reaches RETURN; no live code after failure
+Initcode boundary,"49,152 accepted; 49,153 rejected before mining on baseline",evidence/local/rpc.json; evidence/prague/rpc.json,10-byte output held fixed; nonce and block height unchanged
+Config control,Exact same oversized inputs accepted in relaxed profile,evidence/local/rpc.json; evidence/prague/rpc.json,"Hardhat setting only, no Sovereign cap inferred"
+Metering control,"49,152-byte initcode: Cancun 254,920 / Prague 513,060 gas",evidence/local/results.json; evidence/prague/results.json; https://eips.ethereum.org/EIPS/eip-7623,Prague floor rebuilt from 18 nonzero bytes
+Standalone CLI,"One Axyl participant, tagged image reference",evidence/upstream/rayls-cli-excerpts.json,"Pinned source check, not a booted image"
+Rayls confidentiality,"Different visibility boundaries for on-ledger, Hub, and public pilot",https://docs.rayls.com/docs/enygma-privacy-and-auditing; https://docs.rayls.com/docs/enygma-public,Documented model; no live auditor test

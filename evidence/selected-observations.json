@@ -1,0 +1,363 @@
+{
+  "title": "Private EVM study: selected observations",
+  "scope": "Synthetic local Hardhat/EDR only. This data does not measure a deployed Sovereign, Besu or Avalanche network.",
+  "lab_date": "2026-12-02",
+  "captures": {
+    "cancun": {
+      "archive_path": "local/rpc.json",
+      "archive_sha256": "a27495f9a1566a31c9ba317fbc630f57eeccfb460b9e8cdd201b1bab235feb63",
+      "capture_utc": "2026-12-02T14:42:58.324Z",
+      "local_chain_ids": {
+        "baseline": 31337,
+        "relaxed": 31337,
+        "ledger_a": 31337,
+        "ledger_b": 31338
+      },
+      "identical_runtime_sha256": "e61c1f4988c6da27bb38d4e3f282f8ab90681e8cda608081170afe9648ad7aa9",
+      "contract_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+      "records": {
+        "a_initial": {
+          "rpc_id": 134,
+          "method": "eth_call",
+          "profile": "ledger_a",
+          "test": "isolation",
+          "step": "initial.total",
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "b_initial": {
+          "rpc_id": 139,
+          "method": "eth_call",
+          "profile": "ledger_b",
+          "test": "isolation",
+          "step": "initial.total",
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "a_after_write_a": {
+          "rpc_id": 143,
+          "method": "eth_call",
+          "profile": "ledger_a",
+          "test": "isolation",
+          "step": "after_a.total",
+          "result": "0x000000000000000000000000000000000000000000000000000000000000002a"
+        },
+        "b_after_write_a": {
+          "rpc_id": 144,
+          "method": "eth_call",
+          "profile": "ledger_b",
+          "test": "isolation",
+          "step": "after_a.total",
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "a_failed_viewer_write": {
+          "rpc_id": 146,
+          "method": "eth_getTransactionReceipt",
+          "profile": "ledger_a",
+          "test": "isolation",
+          "step": "denied.receipt",
+          "receipt": {
+            "transactionHash": "0x7911a93f0160ac04cb8d0dd264eefecefc2e524734f8a0b8a1f5d47e51a26bc3",
+            "blockNumber": "0x3",
+            "status": "0x0",
+            "gasUsed": "0x53ea",
+            "logCount": 0
+          }
+        },
+        "a_after_failed_viewer_write": {
+          "rpc_id": 148,
+          "method": "eth_call",
+          "profile": "ledger_a",
+          "test": "isolation",
+          "step": "after_denied.total",
+          "result": "0x000000000000000000000000000000000000000000000000000000000000002a"
+        },
+        "a_after_write_b": {
+          "rpc_id": 152,
+          "method": "eth_call",
+          "profile": "ledger_a",
+          "test": "isolation",
+          "step": "after_b.total",
+          "result": "0x000000000000000000000000000000000000000000000000000000000000002a"
+        },
+        "b_after_write_b": {
+          "rpc_id": 153,
+          "method": "eth_call",
+          "profile": "ledger_b",
+          "test": "isolation",
+          "step": "after_b.total",
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000011"
+        },
+        "baseline_runtime_24577_receipt": {
+          "rpc_id": 40,
+          "method": "eth_getTransactionReceipt",
+          "profile": "baseline",
+          "test": "runtime_24577",
+          "step": "deploy.receipt",
+          "receipt": {
+            "transactionHash": "0x09395f0a21e4a8906f6295f08100eafe6ca1f2f59f3aa1d66a88b0ab99b23f89",
+            "blockNumber": "0x3",
+            "status": "0x0",
+            "gasUsed": "0xb71b00",
+            "logCount": 0
+          }
+        },
+        "baseline_runtime_24577_code": {
+          "rpc_id": 39,
+          "method": "eth_getCode",
+          "profile": "baseline",
+          "test": "runtime_24577",
+          "step": "code.after",
+          "result": "0x"
+        },
+        "baseline_initcode_49153_submission": {
+          "rpc_id": 66,
+          "method": "eth_sendTransaction",
+          "profile": "baseline",
+          "test": "initcode_49153",
+          "step": "submit",
+          "error": {
+            "code": -32602,
+            "message": "\nTrying to send a deployment transaction whose init code length is 49153. The max length allowed by EIP-3860 is 49152.\n\nEnable the 'allowUnlimitedContractSize' option to allow init codes of any length."
+          }
+        },
+        "baseline_initcode_49153_before_height": {
+          "rpc_id": 64,
+          "method": "eth_blockNumber",
+          "profile": "baseline",
+          "test": "initcode_49153",
+          "step": "height.before",
+          "result": "0x5"
+        },
+        "baseline_initcode_49153_after_height": {
+          "rpc_id": 67,
+          "method": "eth_blockNumber",
+          "profile": "baseline",
+          "test": "initcode_49153",
+          "step": "height.after",
+          "result": "0x5"
+        },
+        "baseline_initcode_49153_before_nonce": {
+          "rpc_id": 63,
+          "method": "eth_getTransactionCount",
+          "profile": "baseline",
+          "test": "initcode_49153",
+          "step": "nonce.before",
+          "result": "0x5"
+        },
+        "baseline_initcode_49153_after_nonce": {
+          "rpc_id": 68,
+          "method": "eth_getTransactionCount",
+          "profile": "baseline",
+          "test": "initcode_49153",
+          "step": "nonce.after",
+          "result": "0x5"
+        },
+        "relaxed_runtime_24577_receipt": {
+          "rpc_id": 97,
+          "method": "eth_getTransactionReceipt",
+          "profile": "relaxed",
+          "test": "runtime_24577",
+          "step": "deploy.receipt",
+          "receipt": {
+            "transactionHash": "0x09395f0a21e4a8906f6295f08100eafe6ca1f2f59f3aa1d66a88b0ab99b23f89",
+            "blockNumber": "0x3",
+            "status": "0x1",
+            "gasUsed": "0x4d6d9d",
+            "logCount": 0
+          }
+        },
+        "relaxed_initcode_49153_receipt": {
+          "rpc_id": 127,
+          "method": "eth_getTransactionReceipt",
+          "profile": "relaxed",
+          "test": "initcode_49153",
+          "step": "deploy.receipt",
+          "receipt": {
+            "transactionHash": "0x4fc425bcb45a62ee33f3e00d2b129c4a8fa3ba61bedf32ba8abcce550d2ee6ea",
+            "blockNumber": "0x6",
+            "status": "0x1",
+            "gasUsed": "0x3e3ce",
+            "logCount": 0
+          }
+        }
+      }
+    },
+    "prague": {
+      "archive_path": "prague/rpc.json",
+      "archive_sha256": "9165d399dbb445962bf5f60e0eac5fa1b4203026da68d3446a86f79e276f2642",
+      "capture_utc": "2026-12-02T14:45:45.173Z",
+      "local_chain_ids": {
+        "baseline": 31337,
+        "relaxed": 31337,
+        "ledger_a": 31337,
+        "ledger_b": 31338
+      },
+      "identical_runtime_sha256": "e61c1f4988c6da27bb38d4e3f282f8ab90681e8cda608081170afe9648ad7aa9",
+      "contract_address": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+      "records": {
+        "a_initial": {
+          "rpc_id": 134,
+          "method": "eth_call",
+          "profile": "ledger_a",
+          "test": "isolation",
+          "step": "initial.total",
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "b_initial": {
+          "rpc_id": 139,
+          "method": "eth_call",
+          "profile": "ledger_b",
+          "test": "isolation",
+          "step": "initial.total",
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "a_after_write_a": {
+          "rpc_id": 143,
+          "method": "eth_call",
+          "profile": "ledger_a",
+          "test": "isolation",
+          "step": "after_a.total",
+          "result": "0x000000000000000000000000000000000000000000000000000000000000002a"
+        },
+        "b_after_write_a": {
+          "rpc_id": 144,
+          "method": "eth_call",
+          "profile": "ledger_b",
+          "test": "isolation",
+          "step": "after_a.total",
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "a_failed_viewer_write": {
+          "rpc_id": 146,
+          "method": "eth_getTransactionReceipt",
+          "profile": "ledger_a",
+          "test": "isolation",
+          "step": "denied.receipt",
+          "receipt": {
+            "transactionHash": "0x7911a93f0160ac04cb8d0dd264eefecefc2e524734f8a0b8a1f5d47e51a26bc3",
+            "blockNumber": "0x3",
+            "status": "0x0",
+            "gasUsed": "0x5406",
+            "logCount": 0
+          }
+        },
+        "a_after_failed_viewer_write": {
+          "rpc_id": 148,
+          "method": "eth_call",
+          "profile": "ledger_a",
+          "test": "isolation",
+          "step": "after_denied.total",
+          "result": "0x000000000000000000000000000000000000000000000000000000000000002a"
+        },
+        "a_after_write_b": {
+          "rpc_id": 152,
+          "method": "eth_call",
+          "profile": "ledger_a",
+          "test": "isolation",
+          "step": "after_b.total",
+          "result": "0x000000000000000000000000000000000000000000000000000000000000002a"
+        },
+        "b_after_write_b": {
+          "rpc_id": 153,
+          "method": "eth_call",
+          "profile": "ledger_b",
+          "test": "isolation",
+          "step": "after_b.total",
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000011"
+        },
+        "baseline_runtime_24577_receipt": {
+          "rpc_id": 40,
+          "method": "eth_getTransactionReceipt",
+          "profile": "baseline",
+          "test": "runtime_24577",
+          "step": "deploy.receipt",
+          "receipt": {
+            "transactionHash": "0x09395f0a21e4a8906f6295f08100eafe6ca1f2f59f3aa1d66a88b0ab99b23f89",
+            "blockNumber": "0x3",
+            "status": "0x0",
+            "gasUsed": "0xb71b00",
+            "logCount": 0
+          }
+        },
+        "baseline_runtime_24577_code": {
+          "rpc_id": 39,
+          "method": "eth_getCode",
+          "profile": "baseline",
+          "test": "runtime_24577",
+          "step": "code.after",
+          "result": "0x"
+        },
+        "baseline_initcode_49153_submission": {
+          "rpc_id": 66,
+          "method": "eth_sendTransaction",
+          "profile": "baseline",
+          "test": "initcode_49153",
+          "step": "submit",
+          "error": {
+            "code": -32602,
+            "message": "\nTrying to send a deployment transaction whose init code length is 49153. The max length allowed by EIP-3860 is 49152.\n\nEnable the 'allowUnlimitedContractSize' option to allow init codes of any length."
+          }
+        },
+        "baseline_initcode_49153_before_height": {
+          "rpc_id": 64,
+          "method": "eth_blockNumber",
+          "profile": "baseline",
+          "test": "initcode_49153",
+          "step": "height.before",
+          "result": "0x5"
+        },
+        "baseline_initcode_49153_after_height": {
+          "rpc_id": 67,
+          "method": "eth_blockNumber",
+          "profile": "baseline",
+          "test": "initcode_49153",
+          "step": "height.after",
+          "result": "0x5"
+        },
+        "baseline_initcode_49153_before_nonce": {
+          "rpc_id": 63,
+          "method": "eth_getTransactionCount",
+          "profile": "baseline",
+          "test": "initcode_49153",
+          "step": "nonce.before",
+          "result": "0x5"
+        },
+        "baseline_initcode_49153_after_nonce": {
+          "rpc_id": 68,
+          "method": "eth_getTransactionCount",
+          "profile": "baseline",
+          "test": "initcode_49153",
+          "step": "nonce.after",
+          "result": "0x5"
+        },
+        "relaxed_runtime_24577_receipt": {
+          "rpc_id": 97,
+          "method": "eth_getTransactionReceipt",
+          "profile": "relaxed",
+          "test": "runtime_24577",
+          "step": "deploy.receipt",
+          "receipt": {
+            "transactionHash": "0x09395f0a21e4a8906f6295f08100eafe6ca1f2f59f3aa1d66a88b0ab99b23f89",
+            "blockNumber": "0x3",
+            "status": "0x1",
+            "gasUsed": "0x4d6d9d",
+            "logCount": 0
+          }
+        },
+        "relaxed_initcode_49153_receipt": {
+          "rpc_id": 127,
+          "method": "eth_getTransactionReceipt",
+          "profile": "relaxed",
+          "test": "initcode_49153",
+          "step": "deploy.receipt",
+          "receipt": {
+            "transactionHash": "0x0004f1eba859784419c6f9b8068edd54d4f9a8f195922d25c93488ee026901cb",
+            "blockNumber": "0x6",
+            "status": "0x1",
+            "gasUsed": "0x7d42e",
+            "logCount": 0
+          }
+        }
+      }
+    }
+  }
+}

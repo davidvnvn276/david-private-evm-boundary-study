@@ -1,0 +1,12 @@
+{
+  "engineTitle": "HardhatNetwork/2.29.1/@nomicfoundation/edr/0.3.8",
+  "node": "v24.22.3",
+  "os": "linux",
+  "arch": "x64",
+  "hardhat": "2.29.1",
+  "edr": "0.12.0-next.23",
+  "ethers": "5.8.0",
+  "solc": "0.8.26+commit.8a97fa7a.Emscripten.clang",
+  "capturedAtUtc": "2026-12-02T14:45:45.173Z",
+  "execution": "local child-process IPC; no HTTP or live RPC calls"
+}

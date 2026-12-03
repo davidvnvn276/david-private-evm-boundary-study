@@ -1,0 +1,16 @@
+{
+  "name": "david-private-evm-boundary-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproducible in-process EVM controls for a private EVM explainer",
+  "scripts": {
+    "replay": "node lab/replay.cjs"
+  },
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "devDependencies": {
+    "ethers": "5.8.0",
+    "hardhat": "2.29.1"
+  }
+}

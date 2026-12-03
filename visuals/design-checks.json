@@ -1,0 +1,446 @@
+[
+  {
+    "file": "00-cover.png",
+    "width": 2500,
+    "height": 1000,
+    "altText": "Article cover: same contract code can be deployed to separate ledgers. The two hardware modules are an editorial illustration.",
+    "textBounds": [
+      {
+        "text": "INSTITUTIONAL EVM STUDY",
+        "left": 88,
+        "right": 597.1,
+        "baseline": 120,
+        "fontSize": 32
+      },
+      {
+        "text": "Private EVM,",
+        "left": 84,
+        "right": 1066.9,
+        "baseline": 332,
+        "fontSize": 142
+      },
+      {
+        "text": "in practice.",
+        "left": 84,
+        "right": 941.8,
+        "baseline": 490,
+        "fontSize": 142
+      },
+      {
+        "text": "Same contract code.",
+        "left": 91,
+        "right": 650.2,
+        "baseline": 646,
+        "fontSize": 54
+      },
+      {
+        "text": "Separate ledger state.",
+        "left": 91,
+        "right": 696.1,
+        "baseline": 720,
+        "fontSize": 54
+      },
+      {
+        "text": "RAYLS SOVEREIGN REVIEW  •  HARDHAT LAB",
+        "left": 137,
+        "right": 906.1,
+        "baseline": 829,
+        "fontSize": 32
+      },
+      {
+        "text": "SOURCE REVIEW + REPRODUCIBLE LAB",
+        "left": 93,
+        "right": 668.8,
+        "baseline": 968,
+        "fontSize": 27
+      },
+      {
+        "text": "PRIVATE LEDGER FIELD NOTES",
+        "left": 1962.9,
+        "right": 2410.0,
+        "baseline": 963,
+        "fontSize": 26
+      }
+    ]
+  },
+  {
+    "file": "01-ledger-isolation.png",
+    "width": 1920,
+    "height": 1080,
+    "altText": "Two local ledgers contain the same runtime bytecode at the same address. A write to A changes the totals to 42 and 0. A direct write to B changes them to 42 and 17. A viewer on A can read 42 but cannot update the contract.",
+    "textBounds": [
+      {
+        "text": "01  THE STATE CONTROL",
+        "left": 80,
+        "right": 436.0,
+        "baseline": 85,
+        "fontSize": 25
+      },
+      {
+        "text": "Same address. Separate state.",
+        "left": 76,
+        "right": 1372.6,
+        "baseline": 198,
+        "fontSize": 79
+      },
+      {
+        "text": "The deployed bytecode matched on both local ledgers.",
+        "left": 80,
+        "right": 1130.1,
+        "baseline": 271,
+        "fontSize": 38
+      },
+      {
+        "text": "LEDGER A",
+        "left": 135,
+        "right": 317.6,
+        "baseline": 383,
+        "fontSize": 35
+      },
+      {
+        "text": "CHAIN ID 31337",
+        "left": 649.5,
+        "right": 877.0,
+        "baseline": 380,
+        "fontSize": 27
+      },
+      {
+        "text": "DEPLOY",
+        "left": 191.9,
+        "right": 282.1,
+        "baseline": 490,
+        "fontSize": 24
+      },
+      {
+        "text": "0",
+        "left": 198.7,
+        "right": 275.3,
+        "baseline": 619,
+        "fontSize": 110
+      },
+      {
+        "text": "AFTER WRITE A",
+        "left": 395.9,
+        "right": 592.1,
+        "baseline": 490,
+        "fontSize": 24
+      },
+      {
+        "text": "42",
+        "left": 417.5,
+        "right": 570.5,
+        "baseline": 619,
+        "fontSize": 110
+      },
+      {
+        "text": "AFTER WRITE B",
+        "left": 652.9,
+        "right": 849.1,
+        "baseline": 490,
+        "fontSize": 24
+      },
+      {
+        "text": "42",
+        "left": 674.5,
+        "right": 827.5,
+        "baseline": 619,
+        "fontSize": 110
+      },
+      {
+        "text": "APPROVAL TOTAL · SYNTHETIC FIXTURE",
+        "left": 112,
+        "right": 677.3,
+        "baseline": 719,
+        "fontSize": 26
+      },
+      {
+        "text": "LEDGER B",
+        "left": 1043,
+        "right": 1225.6,
+        "baseline": 383,
+        "fontSize": 35
+      },
+      {
+        "text": "CHAIN ID 31338",
+        "left": 1557.5,
+        "right": 1785.0,
+        "baseline": 380,
+        "fontSize": 27
+      },
+      {
+        "text": "DEPLOY",
+        "left": 1099.9,
+        "right": 1190.1,
+        "baseline": 490,
+        "fontSize": 24
+      },
+      {
+        "text": "0",
+        "left": 1106.7,
+        "right": 1183.3,
+        "baseline": 619,
+        "fontSize": 110
+      },
+      {
+        "text": "AFTER WRITE A",
+        "left": 1303.9,
+        "right": 1500.1,
+        "baseline": 490,
+        "fontSize": 24
+      },
+      {
+        "text": "0",
+        "left": 1363.7,
+        "right": 1440.3,
+        "baseline": 619,
+        "fontSize": 110
+      },
+      {
+        "text": "AFTER WRITE B",
+        "left": 1560.9,
+        "right": 1757.1,
+        "baseline": 490,
+        "fontSize": 24
+      },
+      {
+        "text": "17",
+        "left": 1582.5,
+        "right": 1735.5,
+        "baseline": 619,
+        "fontSize": 110
+      },
+      {
+        "text": "APPROVAL TOTAL · SYNTHETIC FIXTURE",
+        "left": 1020,
+        "right": 1585.3,
+        "baseline": 719,
+        "fontSize": 26
+      },
+      {
+        "text": "VIEWER ON A",
+        "left": 114,
+        "right": 301.2,
+        "baseline": 880,
+        "fontSize": 26
+      },
+      {
+        "text": "Read 42. Write of 99 failed. No approval event.",
+        "left": 435,
+        "right": 1446.4,
+        "baseline": 883,
+        "fontSize": 38
+      },
+      {
+        "text": "Application write permission was tested inside the fixture.",
+        "left": 114,
+        "right": 957.4,
+        "baseline": 927,
+        "fontSize": 29
+      },
+      {
+        "text": "LOCAL HARDHAT LEDGERS",
+        "left": 81,
+        "right": 418.5,
+        "baseline": 1042,
+        "fontSize": 24
+      },
+      {
+        "text": "NO NETWORK ADMISSION TEST",
+        "left": 1436.5,
+        "right": 1829.0,
+        "baseline": 1042,
+        "fontSize": 24
+      }
+    ]
+  },
+  {
+    "file": "02-deployment-limits.png",
+    "width": 1920,
+    "height": 1080,
+    "altText": "In the local baseline, 24,576 bytes of runtime deployed but 24,577 mined with a failed receipt. 49,152 bytes of initcode deployed but 49,153 was rejected before mining. Both oversized inputs deployed with the relaxed Hardhat setting.",
+    "textBounds": [
+      {
+        "text": "02  THE DEPLOYMENT CONTROL",
+        "left": 80,
+        "right": 521.2,
+        "baseline": 85,
+        "fontSize": 25
+      },
+      {
+        "text": "One extra byte changes the result.",
+        "left": 76,
+        "right": 1459.8,
+        "baseline": 189,
+        "fontSize": 74
+      },
+      {
+        "text": "24 local size cases across Cancun and Prague.",
+        "left": 80,
+        "right": 963.3,
+        "baseline": 258,
+        "fontSize": 38
+      },
+      {
+        "text": "RUNTIME CODE",
+        "left": 111,
+        "right": 374.9,
+        "baseline": 368,
+        "fontSize": 35
+      },
+      {
+        "text": "EIP-170",
+        "left": 771.4,
+        "right": 881.0,
+        "baseline": 366,
+        "fontSize": 26
+      },
+      {
+        "text": "ACCEPTED",
+        "left": 114,
+        "right": 238.0,
+        "baseline": 471,
+        "fontSize": 24
+      },
+      {
+        "text": "24,576 B",
+        "left": 111,
+        "right": 448.9,
+        "baseline": 548,
+        "fontSize": 68
+      },
+      {
+        "text": "+1 BYTE",
+        "left": 114,
+        "right": 222.4,
+        "baseline": 627,
+        "fontSize": 24
+      },
+      {
+        "text": "24,577 B",
+        "left": 111,
+        "right": 434.0,
+        "baseline": 706,
+        "fontSize": 65
+      },
+      {
+        "text": "Mined with a failed receipt",
+        "left": 453,
+        "right": 876.8,
+        "baseline": 643,
+        "fontSize": 28
+      },
+      {
+        "text": "Expected address had no code.",
+        "left": 453,
+        "right": 846.1,
+        "baseline": 691,
+        "fontSize": 25
+      },
+      {
+        "text": "Constructor reached RETURN.",
+        "left": 114,
+        "right": 488.6,
+        "baseline": 759,
+        "fontSize": 25
+      },
+      {
+        "text": "INITCODE",
+        "left": 1019,
+        "right": 1194.6,
+        "baseline": 368,
+        "fontSize": 35
+      },
+      {
+        "text": "EIP-3860",
+        "left": 1663.8,
+        "right": 1789.0,
+        "baseline": 366,
+        "fontSize": 26
+      },
+      {
+        "text": "ACCEPTED",
+        "left": 1022,
+        "right": 1146.0,
+        "baseline": 471,
+        "fontSize": 24
+      },
+      {
+        "text": "49,152 B",
+        "left": 1019,
+        "right": 1356.9,
+        "baseline": 548,
+        "fontSize": 68
+      },
+      {
+        "text": "+1 BYTE",
+        "left": 1022,
+        "right": 1130.4,
+        "baseline": 627,
+        "fontSize": 24
+      },
+      {
+        "text": "49,153 B",
+        "left": 1019,
+        "right": 1342.0,
+        "baseline": 706,
+        "fontSize": 65
+      },
+      {
+        "text": "Rejected before mining",
+        "left": 1361,
+        "right": 1730.2,
+        "baseline": 643,
+        "fontSize": 28
+      },
+      {
+        "text": "No new block or nonce change.",
+        "left": 1361,
+        "right": 1754.4,
+        "baseline": 691,
+        "fontSize": 25
+      },
+      {
+        "text": "Deployed output held at 10 bytes.",
+        "left": 1022,
+        "right": 1450.8,
+        "baseline": 759,
+        "fontSize": 25
+      },
+      {
+        "text": "RELAXED HARDHAT PROFILE",
+        "left": 129,
+        "right": 538.8,
+        "baseline": 888,
+        "fontSize": 28
+      },
+      {
+        "text": "The same two over-limit inputs deployed.",
+        "left": 129,
+        "right": 833.6,
+        "baseline": 924,
+        "fontSize": 30
+      },
+      {
+        "text": "MATCHED ON BOTH FORK SETTINGS",
+        "left": 1359.9,
+        "right": 1793.0,
+        "baseline": 912,
+        "fontSize": 24
+      },
+      {
+        "text": "LOCAL HARDHAT SIZE CONTROL",
+        "left": 81,
+        "right": 494.3,
+        "baseline": 1042,
+        "fontSize": 24
+      },
+      {
+        "text": "SOVEREIGN CAP NOT MEASURED",
+        "left": 1420.5,
+        "right": 1830.0,
+        "baseline": 1042,
+        "fontSize": 24
+      }
+    ]
+  }
+]

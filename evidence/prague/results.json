@@ -1,0 +1,173 @@
+{
+  "fixture": "DAVID private EVM portability lab v1",
+  "hardfork": "prague",
+  "chainIds": {
+    "baseline": 31337,
+    "relaxed": 31337,
+    "ledger_a": 31337,
+    "ledger_b": 31338
+  },
+  "isolation": {
+    "address": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+    "runtimeSha256": "e61c1f4988c6da27bb38d4e3f282f8ab90681e8cda608081170afe9648ad7aa9",
+    "deploymentCount": 2,
+    "authorisedWrites": 2,
+    "rejectedWrites": 1,
+    "viewerReads": [
+      42,
+      17
+    ],
+    "steps": {
+      "initial": [
+        0,
+        0
+      ],
+      "afterA": [
+        42,
+        0
+      ],
+      "afterDenied": [
+        42,
+        0
+      ],
+      "afterB": [
+        42,
+        17
+      ]
+    }
+  },
+  "sizeTests": [
+    {
+      "profile": "baseline",
+      "case": "runtime_24575",
+      "initcodeBytes": 24590,
+      "intendedRuntimeBytes": 24575,
+      "actualRuntimeBytes": 24575,
+      "initcodeSha256": "49469fdb619d22d8102f89737d569a0ff35ffa9baba03c97d8b75f5444df022e",
+      "runtimeSha256": "eda9e2965d0397c68928605c7bdb71928befd49775c34edbca1fe024c51c0036",
+      "gasUsed": 5073916,
+      "outcome": "deployed"
+    },
+    {
+      "profile": "baseline",
+      "case": "runtime_24576",
+      "initcodeBytes": 24591,
+      "intendedRuntimeBytes": 24576,
+      "actualRuntimeBytes": 24576,
+      "initcodeSha256": "94e28b3e435703a0a7542bc6b1d1a7d122cc9ae456169b0847a66e2b76019214",
+      "runtimeSha256": "1629f018810b5745bf8ad2627b4ac849bb2a9d0e713095ad43ebf895cf4c9ae6",
+      "gasUsed": 5074096,
+      "outcome": "deployed"
+    },
+    {
+      "profile": "baseline",
+      "case": "runtime_24577",
+      "initcodeBytes": 24592,
+      "intendedRuntimeBytes": 24577,
+      "actualRuntimeBytes": 0,
+      "initcodeSha256": "00690367437801e5bb71fc69100cc6424525c651922a83b8a4b97a3068ef8f18",
+      "runtimeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gasUsed": 12000000,
+      "outcome": "mined-failed"
+    },
+    {
+      "profile": "baseline",
+      "case": "initcode_49151",
+      "initcodeBytes": 49151,
+      "intendedRuntimeBytes": 10,
+      "actualRuntimeBytes": 10,
+      "initcodeSha256": "202f5fd00b4855cd74e124efc883ba46d106528043c1a1698402c231d0ac958b",
+      "runtimeSha256": "3faeb100e2cf946f18152ffd1ab6ef455400a84a1425104db6540cb409b74090",
+      "gasUsed": 513050,
+      "outcome": "deployed"
+    },
+    {
+      "profile": "baseline",
+      "case": "initcode_49152",
+      "initcodeBytes": 49152,
+      "intendedRuntimeBytes": 10,
+      "actualRuntimeBytes": 10,
+      "initcodeSha256": "1d2e4c0ed4936c66a1e9e36595df690d9f9f1e97ef7c5a5d541b02270239f778",
+      "runtimeSha256": "3faeb100e2cf946f18152ffd1ab6ef455400a84a1425104db6540cb409b74090",
+      "gasUsed": 513060,
+      "outcome": "deployed"
+    },
+    {
+      "profile": "baseline",
+      "case": "initcode_49153",
+      "initcodeBytes": 49153,
+      "intendedRuntimeBytes": 10,
+      "actualRuntimeBytes": 0,
+      "initcodeSha256": "cc31f420c31a8475c161058618b89990bd4adde3beb8d1ceb1f9ddb7c95b4658",
+      "runtimeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gasUsed": null,
+      "outcome": "submission-rejected"
+    },
+    {
+      "profile": "relaxed",
+      "case": "runtime_24575",
+      "initcodeBytes": 24590,
+      "intendedRuntimeBytes": 24575,
+      "actualRuntimeBytes": 24575,
+      "initcodeSha256": "49469fdb619d22d8102f89737d569a0ff35ffa9baba03c97d8b75f5444df022e",
+      "runtimeSha256": "eda9e2965d0397c68928605c7bdb71928befd49775c34edbca1fe024c51c0036",
+      "gasUsed": 5073916,
+      "outcome": "deployed"
+    },
+    {
+      "profile": "relaxed",
+      "case": "runtime_24576",
+      "initcodeBytes": 24591,
+      "intendedRuntimeBytes": 24576,
+      "actualRuntimeBytes": 24576,
+      "initcodeSha256": "94e28b3e435703a0a7542bc6b1d1a7d122cc9ae456169b0847a66e2b76019214",
+      "runtimeSha256": "1629f018810b5745bf8ad2627b4ac849bb2a9d0e713095ad43ebf895cf4c9ae6",
+      "gasUsed": 5074096,
+      "outcome": "deployed"
+    },
+    {
+      "profile": "relaxed",
+      "case": "runtime_24577",
+      "initcodeBytes": 24592,
+      "intendedRuntimeBytes": 24577,
+      "actualRuntimeBytes": 24577,
+      "initcodeSha256": "00690367437801e5bb71fc69100cc6424525c651922a83b8a4b97a3068ef8f18",
+      "runtimeSha256": "7e651ed92683ceb5b3da4438513bcff36314699cc89f8154c3ce0387ab808c76",
+      "gasUsed": 5074333,
+      "outcome": "deployed"
+    },
+    {
+      "profile": "relaxed",
+      "case": "initcode_49151",
+      "initcodeBytes": 49151,
+      "intendedRuntimeBytes": 10,
+      "actualRuntimeBytes": 10,
+      "initcodeSha256": "202f5fd00b4855cd74e124efc883ba46d106528043c1a1698402c231d0ac958b",
+      "runtimeSha256": "3faeb100e2cf946f18152ffd1ab6ef455400a84a1425104db6540cb409b74090",
+      "gasUsed": 513050,
+      "outcome": "deployed"
+    },
+    {
+      "profile": "relaxed",
+      "case": "initcode_49152",
+      "initcodeBytes": 49152,
+      "intendedRuntimeBytes": 10,
+      "actualRuntimeBytes": 10,
+      "initcodeSha256": "1d2e4c0ed4936c66a1e9e36595df690d9f9f1e97ef7c5a5d541b02270239f778",
+      "runtimeSha256": "3faeb100e2cf946f18152ffd1ab6ef455400a84a1425104db6540cb409b74090",
+      "gasUsed": 513060,
+      "outcome": "deployed"
+    },
+    {
+      "profile": "relaxed",
+      "case": "initcode_49153",
+      "initcodeBytes": 49153,
+      "intendedRuntimeBytes": 10,
+      "actualRuntimeBytes": 10,
+      "initcodeSha256": "cc31f420c31a8475c161058618b89990bd4adde3beb8d1ceb1f9ddb7c95b4658",
+      "runtimeSha256": "3faeb100e2cf946f18152ffd1ab6ef455400a84a1425104db6540cb409b74090",
+      "gasUsed": 513070,
+      "outcome": "deployed"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "compiler": "0.8.26+commit.8a97fa7a.Emscripten.clang",
+  "settings": {
+    "evmVersion": "cancun",
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "metadata": {
+      "bytecodeHash": "none"
+    },
+    "outputSelection": {
+      "*": {
+        "*": [
+          "abi",
+          "evm.bytecode.object",
+          "evm.deployedBytecode.immutableReferences"
+        ]
+      }
+    }
+  },
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "inputs": [],
+      "name": "NotOperator",
+      "type": "error"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "author",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "oldTotal",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "newTotal",
+          "type": "uint256"
+        }
+      ],
+      "name": "ApprovalRecorded",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "approvalTotal",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "operator",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "newTotal",
+          "type": "uint256"
+        }
+      ],
+      "name": "setTotal",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "evm": {
+    "bytecode": {
+      "object": "60a0604052348015600e575f80fd5b50336080526080516101656100305f395f8181605d015260bd01526101655ff3fe608060405234801561000f575f80fd5b506004361061003f575f3560e01c80631f8d1d5014610043578063570ca73514610058578063b4c0c66e1461009c575b5f80fd5b610056610051366004610141565b6100b2565b005b61007f7f000000000000000000000000000000000000000000000000000000000000000081565b6040516001600160a01b0390911681526020015b60405180910390f35b6100a45f5481565b604051908152602001610093565b336001600160a01b037f000000000000000000000000000000000000000000000000000000000000000016146100fb57604051631f0853c160e21b815260040160405180910390fd5b5f805490829055604080518281526020810184905233917fac7ebfa2d5aadb50cb279f5bbb78cb0e18619599dfd4cf32c25b29dc75a511b2910160405180910390a25050565b5f60208284031215610151575f80fd5b503591905056fea164736f6c634300081a000a"
+    },
+    "deployedBytecode": {
+      "immutableReferences": {
+        "4": [
+          {
+            "length": 32,
+            "start": 93
+          },
+          {
+            "length": 32,
+            "start": 189
+          }
+        ]
+      }
+    }
+  }
+}
